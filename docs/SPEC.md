@@ -1,36 +1,43 @@
-# Showcase: spec (DRAFT, not yet approved)
+# Showcase: spec
 
-## §1 Goal
-One public page linking to everything Jordan has built and will build. Hosted on Netlify from this repo.
+## Goal
+A static site that people can find through search. It shows what Jordan has built, links to each project's repo, explains what each tool does and how to use it, and offers free D&D maps.
 
-## §2 What is listed (proposed)
-| Project | Links |
-| --- | --- |
-| My Brain | https://myadhdbrain.netlify.app, repo |
-| Catacombs of Despair | https://catacombsofdespair.netlify.app |
-| Worst Games | https://worst-games.netlify.app |
-| Grid Explorer (D&D tool) | https://github.com/blargoflatsome/grid-explorer (its README covers install and use) |
+**Site Name:** TBD
+**URL:** TBD
+**Headline:** TBD
 
-- Cards are grouped: Apps, Games, D&D tools.
-- Adding a project means adding one entry to a single data file.
+## Projects to showcase
+| Project | Group | Repo |
+| --- | --- | --- |
+| My Brain | Apps | https://github.com/blargoflatsome/myBrain |
+| Worst Games | Games | https://worst-games.netlify.app |
+| Grid Explorer | D&D tools | https://github.com/blargoflatsome/grid-explorer |
 
-## §3 Look
-Follows the [Brand breakdown](https://claude.ai/artifact/G8TooDn18TWU57zw5rYsqH) (Jordan's private doc).
+- Each project has its own page: what it does, how to use it, screenshots and the repo link if it is a tool, or A link to the website if it's a website like Worst Games. When in doubt, ask.
+- A home page lists a card for each project.
+- Adding a project means adding one Markdown file and its screenshots.
 
-- Background `#14181d`, accent `#8FB5D3` for everything clickable.
-- Each card carries its project's colour. These are still suggestions: Catacombs and D&D tools `#E0A04A`, Worst Games `#FF4FA3` or `#B6E61E`, My Brain none.
-- Dark only. The brand doc allows an optional light mode; the coding rules forbid one.
-- Voice: gentle, self-aware, never salesy.
+## About Me
+A page that says a little about me and why I've built these tools and this showcase of them. The fact that I used AI as a tool should be very clear.
 
-## §4 Support
+## Search SEO
+- Every page is generated as HTML at build time, with its own address, title and description.
+- Sitemap, `robots.txt`, canonical addresses, link previews and structured data.
+- Images have alt text and are resized and compressed.
+- Choose the final address before launch.
+
+## Look
+Follows Mentok's brand page (`rules/brand.md`).
+
+## Support
 A Ko-fi tip link (one-time tips). Not shown until Jordan provides the link.
 
-## §5 Stack and standards
-- The wiki's coding rules: Vue, TypeScript, Tailwind, Vitest, Playwright. GitHub and Netlify.
-- Lint as My Brain does: ESLint (Vue recommended, TypeScript recommended, template before script), `jscpd` with threshold 0, `--max-warnings 0`. My Brain's app-specific rules are left out.
+## Stack and standards
+- Nuxt, generated as a static site, with TypeScript and Tailwind.
+- Nuxt Content for the write-ups, Nuxt Image for screenshots and previews, Nuxt SEO.
+- Skip Vitest and Playwright, as that is overkill for a basic site like this.
+- Lint: ESLint (Vue recommended, TypeScript recommended, template before script)
 
-## §6 Open questions
-1. Is the list in §2 right? Should `fourshame`, `despair`, `urroth` or jordanbuermann.com be on it?
-2. Worst Games colour: pink or lime?
-3. Site name, Netlify address and headline. The brand doc offers "Things I made, things I shouldn't have made, and things I haven't made yet."
-4. A footer credit like My Brain's? A licence file?
+## Footer Credit
+Conceived of by Jordan Buermann 
